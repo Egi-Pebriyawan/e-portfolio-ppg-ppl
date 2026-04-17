@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model Guru - Egi Pebriyawan E-Portfolio PPL</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-slate-50">
+
+    <!-- Navbar -->
+    <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm border-b border-gray-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-xl font-bold text-blue-900 tracking-tight">E-Portfolio <span class="text-blue-600">PPL</span></a>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:space-x-8">
+                    <a href="index.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Profil</a>
+                    <a href="artefak.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Artefak</a>
+                    <a href="analisis.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Analisis</a>
+                    <a href="model-guru.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-blue-600 border-b-2 border-blue-600">Model Guru</a>
+                </div>
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100">
+            <div class="pt-2 pb-3 space-y-1">
+                <a href="index.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Profil</a>
+                <a href="artefak.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Artefak</a>
+                <a href="analisis.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Analisis</a>
+                <a href="model-guru.html" class="block pl-3 pr-4 py-2 border-l-4 border-blue-600 text-base font-medium text-blue-700 bg-blue-50">Model Guru</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="py-16">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 reveal">
+                <h1 class="section-title">Model Guru Profesional</h1>
+                <p class="text-gray-500 mt-4 text-lg max-w-2xl mx-auto">
+                    Visi dan misi dalam membentuk karakter guru masa depan yang kompeten dan berintegritas.
+                </p>
+            </div>
+
+            <!-- SECTION: Visi Misi -->
+            <div class="bg-blue-900 rounded-[3rem] p-12 text-white mb-20 relative overflow-hidden reveal">
+                <div class="relative z-10">
+                    <div class="flex items-center mb-8">
+                        <div class="h-px bg-blue-400 flex-grow mr-6"></div>
+                        <h2 class="text-xl font-bold uppercase tracking-widest text-blue-400">Visi Saya</h2>
+                        <div class="h-px bg-blue-400 flex-grow ml-6"></div>
+                    </div>
+                    <p class="text-3xl md:text-4xl font-bold text-center mb-12 italic leading-tight">
+                        "Melek Teknologi, Membumi Pedagogi"
+                    </p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                        <div class="bg-white/10 backdrop-blur-md p-8 rounded-3xl border border-white/10 hover-lift">
+                            <div class="w-12 h-12 bg-blue-500 rounded-2xl flex items-center justify-center mb-6 text-2xl">
+                                <i class="fa-solid fa-microchip"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Integrasi Digital</h3>
+                            <p class="text-blue-100 text-sm">Memanfaatkan tools modern untuk memudahkan pemahaman konsep-konsep abstrak pada siswa.</p>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur-md p-8 rounded-3xl border border-white/10 hover-lift">
+                            <div class="w-12 h-12 bg-teal-500 rounded-2xl flex items-center justify-center mb-6 text-2xl">
+                                <i class="fa-solid fa-heart-pulse"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Pedagogi Humanis</h3>
+                            <p class="text-blue-100 text-sm">Menempatkan siswa sebagai subjek didik dengan pendekatan yang suportif dan inklusif.</p>
+                        </div>
+                        <div class="bg-white/10 backdrop-blur-md p-8 rounded-3xl border border-white/10 hover-lift">
+                            <div class="w-12 h-12 bg-amber-500 rounded-2xl flex items-center justify-center mb-6 text-2xl">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <h3 class="text-xl font-bold mb-3">Belajar Sepanjang Hayat</h3>
+                            <p class="text-blue-100 text-sm">Berkomitmen untuk terus belajar dan beradaptasi terhadap perubahan zaman dan teknologi.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Decorative Circle -->
+                <div class="absolute -right-20 -bottom-20 w-64 h-64 bg-blue-800 rounded-full opacity-50"></div>
+                <div class="absolute -left-20 -top-20 w-48 h-48 bg-blue-400 rounded-full opacity-20 filter blur-3xl"></div>
+            </div>
+
+            <!-- SECTION: Kompetensi -->
+            <div class="reveal">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-4">4 Pilar Kompetensi Guru</h2>
+                    <p class="text-gray-500">Standar profesionalisme yang dijunjung tinggi selama praktik pengalaman lapangan.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Pedagogik -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:border-blue-200 transition-all flex border-l-[12px] border-blue-600">
+                        <div class="flex-shrink-0 mr-6">
+                            <div class="w-14 h-14 bg-blue-50 rounded-2xl flex items-center justify-center text-blue-600 text-2xl shadow-inner">
+                                <i class="fa-solid fa-users-gear"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Kompetensi Pedagogik</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Kemampuan mengelola pembelajaran yang meliputi pemahaman terhadap peserta didik, perancangan dan pelaksanaan pembelajaran, evaluasi hasil belajar, dan pengembangan peserta didik untuk mengaktualisasikan berbagai potensi yang dimilikinya.
+                                <span class="block mt-2 font-semibold text-blue-600">Fokus: Asesmen diagnostik & pembelajaran berdiferensiasi.</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Profesional -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:border-teal-200 transition-all flex border-l-[12px] border-teal-500">
+                        <div class="flex-shrink-0 mr-6">
+                            <div class="w-14 h-14 bg-teal-50 rounded-2xl flex items-center justify-center text-teal-600 text-2xl shadow-inner">
+                                <i class="fa-solid fa-briefcase"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Kompetensi Profesional</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Kemampuan penguasaan materi pembelajaran secara luas dan mendalam yang memungkinkannya membimbing peserta didik memenuhi standar kompetensi.
+                                <span class="block mt-2 font-semibold text-teal-600">Fokus: Pemrograman Dasar, Jaringan, & Google Workspace.</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Sosial -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:border-amber-200 transition-all flex border-l-[12px] border-amber-500">
+                        <div class="flex-shrink-0 mr-6">
+                            <div class="w-14 h-14 bg-amber-50 rounded-2xl flex items-center justify-center text-amber-600 text-2xl shadow-inner">
+                                <i class="fa-solid fa-comments"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Kompetensi Sosial</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Kemampuan pendidik sebagai bagian dari masyarakat untuk berkomunikasi dan bergaul secara efektif dengan peserta didik, sesama pendidik, tenaga kependidikan, orang tua/wali peserta didik, dan masyarakat sekitar.
+                                <span class="block mt-2 font-semibold text-amber-600">Fokus: Komunikasi efektif & kolaborasi tim.</span>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Kepribadian -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border border-gray-100 hover:border-rose-200 transition-all flex border-l-[12px] border-rose-500">
+                        <div class="flex-shrink-0 mr-6">
+                            <div class="w-14 h-14 bg-rose-50 rounded-2xl flex items-center justify-center text-rose-600 text-2xl shadow-inner">
+                                <i class="fa-solid fa-user-shield"></i>
+                            </div>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">Kompetensi Kepribadian</h3>
+                            <p class="text-gray-600 text-sm leading-relaxed">
+                                Kemampuan personal yang mencerminkan kepribadian yang mantap, stabil, dewasa, arif, dan berwibawa, menjadi teladan bagi peserta didik, dan berakhlak mulia.
+                                <span class="block mt-2 font-semibold text-rose-600">Fokus: Integritas digital & anti plagiarisme.</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-white py-12 mt-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <span class="text-xl font-bold tracking-tight">E-Portfolio <span class="text-blue-400">PPL</span></span>
+            <p class="text-slate-400 text-sm mt-4">&copy; 2026 Egi Pebriyawan. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Main JS -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
