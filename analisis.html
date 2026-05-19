@@ -1,130 +1,123 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Analisis - Egi Pebriyawan E-Portfolio PPL</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Custom Styles -->
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css" />
     <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body class="bg-slate-50">
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body class="bg-slate-50">
     <!-- Navbar -->
     <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm border-b border-gray-100">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-16 items-center">
-                <div class="flex-shrink-0 flex items-center">
-                    <a href="index.html" class="text-xl font-bold text-blue-900 tracking-tight">E-Portfolio <span class="text-blue-600">PPL</span></a>
-                </div>
-                <div class="hidden md:ml-6 md:flex md:space-x-8">
-                    <a href="index.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Profil</a>
-                    <a href="artefak.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Artefak</a>
-                    <a href="analisis.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-blue-600 border-b-2 border-blue-600">Analisis</a>
-                    <a href="model-guru.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Model Guru</a>
-                </div>
-                <div class="flex items-center md:hidden">
-                    <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
-                        <i class="fa-solid fa-bars text-xl"></i>
-                    </button>
-                </div>
-            </div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-16 items-center">
+          <div class="flex-shrink-0 flex items-center">
+            <a href="index.html" class="text-xl font-bold text-blue-900 tracking-tight">E-Portfolio <span class="text-blue-600">PPL</span></a>
+          </div>
+          <div class="hidden md:ml-6 md:flex md:space-x-8">
+            <a href="index.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Profil</a>
+            <a href="artefak.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Artefak</a>
+            <a href="analisis.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-blue-600 border-b-2 border-blue-600">Analisis</a>
+            <a href="model-guru.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Model Guru</a>
+          </div>
+          <div class="flex items-center md:hidden">
+            <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
+              <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+          </div>
         </div>
+      </div>
 
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100">
-            <div class="pt-2 pb-3 space-y-1">
-                <a href="index.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Profil</a>
-                <a href="artefak.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Artefak</a>
-                <a href="analisis.html" class="block pl-3 pr-4 py-2 border-l-4 border-blue-600 text-base font-medium text-blue-700 bg-blue-50">Analisis</a>
-                <a href="model-guru.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Model Guru</a>
-            </div>
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100">
+        <div class="pt-2 pb-3 space-y-1">
+          <a href="index.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Profil</a>
+          <a href="artefak.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Artefak</a>
+          <a href="analisis.html" class="block pl-3 pr-4 py-2 border-l-4 border-blue-600 text-base font-medium text-blue-700 bg-blue-50">Analisis</a>
+          <a href="model-guru.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Model Guru</a>
         </div>
+      </div>
     </nav>
 
     <main class="py-16">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16 reveal">
-                <h1 class="section-title">Analisis Mendalam</h1>
-                <p class="text-gray-500 mt-4 text-lg">
-                    Refleksi kritis terhadap artefak pembelajaran yang telah diimplementasikan di kelas.
-                </p>
-            </div>
-
-            <!-- Analysis List -->
-            <div class="space-y-12">
-                <!-- Analysis Card 1 -->
-                <article class="bg-white rounded-3xl shadow-lg border border-gray-100 overflow-hidden reveal">
-                    <div class="p-8 border-b border-gray-50 bg-gradient-to-r from-blue-50 to-white">
-                        <span class="px-3 py-1 bg-blue-600 text-white text-xs font-bold rounded-full uppercase tracking-wider">Artefak 1</span>
-                        <h2 class="text-2xl font-bold text-gray-900 mt-4">RPP Kelas XI – Pemrograman C++</h2>
-                    </div>
-                    <div class="p-8">
-                        <div class="grid grid-cols-1 gap-8">
-                            <div>
-                                <h3 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2"><i class="fa-solid fa-map-location-dot mr-2"></i> Konteks</h3>
-                                <p class="text-gray-600 leading-relaxed">Lab Komputer, pencahayaan redup, tanpa client management software. Kondisi fisik lab menantang fokus siswa, sehingga pendekatan demonstrasi langsung menjadi sangat krusial.</p>
-                            </div>
-                            <div>
-                                <h3 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2"><i class="fa-solid fa-bullseye mr-2"></i> Tujuan</h3>
-                                <p class="text-gray-600 leading-relaxed">Siswa memahami konsep percabangan IF-ELSE melalui praktik langsung dan mampu mengimplementasikannya dalam kasus logika sederhana di kehidupan sehari-hari.</p>
-                            </div>
-                            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                                <div class="bg-green-50 p-6 rounded-2xl border border-green-100">
-                                    <h3 class="text-sm font-bold text-green-700 uppercase tracking-widest mb-2"><i class="fa-solid fa-circle-plus mr-2"></i> Kelebihan</h3>
-                                    <p class="text-gray-600 text-sm">Apersepsi biner yang menjawab kebingungan mendasar siswa tentang bagaimana komputer "berpikir". Hal ini membangkitkan rasa ingin tahu yang tinggi sejak awal kelas.</p>
-                                </div>
-                                <div class="bg-red-50 p-6 rounded-2xl border border-red-100">
-                                    <h3 class="text-sm font-bold text-red-700 uppercase tracking-widest mb-2"><i class="fa-solid fa-circle-minus mr-2"></i> Kekurangan</h3>
-                                    <p class="text-gray-600 text-sm">Kegiatan apersepsi memakan waktu terlalu lama (20 menit), sehingga waktu praktik mandiri menjadi sedikit berkurang. Belum ada skenario cadangan jika terjadi kendala teknis di lab.</p>
-                                </div>
-                            </div>
-                            <div class="border-t border-gray-100 pt-8">
-                                <h3 class="text-sm font-bold text-blue-900 uppercase tracking-widest mb-3"><i class="fa-solid fa-book-open mr-2"></i> Kajian Teori</h3>
-                                <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 italic text-gray-700">
-                                    "Konstruktivisme Piaget + ZPD Vygotsky (TaRL sebagai scaffolding). Memberikan dukungan yang tepat pada waktu yang tepat untuk membantu siswa mencapai potensi maksimal mereka."
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Analysis Card 2 (Placeholder) -->
-                <article class="bg-white rounded-3xl shadow-md border border-gray-100 overflow-hidden opacity-80 reveal">
-                    <div class="p-8 border-b border-gray-50">
-                        <span class="px-3 py-1 bg-gray-500 text-white text-xs font-bold rounded-full uppercase tracking-wider">Artefak 2</span>
-                        <h2 class="text-2xl font-bold text-gray-400 mt-4">Analisis Media Pembelajaran</h2>
-                    </div>
-                    <div class="p-12 text-center italic text-gray-400">
-                        [Analisis untuk Media Pembelajaran akan diisi oleh Pak Egi]
-                    </div>
-                </article>
-
-                <!-- Analysis Card 3 (Placeholder) -->
-                <article class="bg-white rounded-3xl shadow-md border border-gray-100 overflow-hidden opacity-80 reveal">
-                    <div class="p-8 border-b border-gray-50">
-                        <span class="px-3 py-1 bg-gray-500 text-white text-xs font-bold rounded-full uppercase tracking-wider">Artefak 3</span>
-                        <h2 class="text-2xl font-bold text-gray-400 mt-4">Analisis Hasil Kerja Siswa</h2>
-                    </div>
-                    <div class="p-12 text-center italic text-gray-400">
-                        [Analisis untuk Hasil Kerja Siswa akan diisi oleh Pak Egi]
-                    </div>
-                </article>
-            </div>
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 reveal">
+          <h1 class="section-title">Analisis Mendalam</h1>
+          <p class="text-gray-500 mt-4 text-lg">Refleksi kritis terhadap artefak pembelajaran yang telah diimplementasikan di kelas.</p>
         </div>
+
+        <!-- Analysis List -->
+        <div class="space-y-12">
+          <!-- Analysis Card 1 -->
+          <article class="bg-white rounded-3xl shadow-lg border border-gray-100 overflow-hidden reveal">
+            <div class="p-8 border-b border-gray-50 bg-gradient-to-r from-blue-50 to-white">
+              <span class="px-3 py-1 bg-blue-600 text-white text-xs font-bold rounded-full uppercase tracking-wider">Artefak 1</span>
+              <h2 class="text-2xl font-bold text-gray-900 mt-4">RPP Kelas XI – Pemrograman C</h2>
+            </div>
+            <div class="p-8">
+              <div class="grid grid-cols-1 gap-8">
+                <div>
+                  <h3 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2"><i class="fa-solid fa-map-location-dot mr-2"></i> Konteks</h3>
+                  <p class="text-gray-600 leading-relaxed">Lab Komputer, pencahayaan redup, tanpa client management software. Kondisi fisik lab menantang fokus siswa, sehingga pendekatan demonstrasi langsung menjadi sangat krusial.</p>
+                </div>
+                <div>
+                  <h3 class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-2"><i class="fa-solid fa-bullseye mr-2"></i> Tujuan</h3>
+                  <p class="text-gray-600 leading-relaxed">Siswa memahami konsep percabangan IF-ELSE melalui praktik langsung dan mampu mengimplementasikannya dalam kasus logika sederhana di kehidupan sehari-hari.</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                  <div class="bg-green-50 p-6 rounded-2xl border border-green-100">
+                    <h3 class="text-sm font-bold text-green-700 uppercase tracking-widest mb-2"><i class="fa-solid fa-circle-plus mr-2"></i> Kelebihan</h3>
+                    <p class="text-gray-600 text-sm">Apersepsi biner yang menjawab kebingungan mendasar siswa tentang bagaimana komputer "berpikir". Hal ini membangkitkan rasa ingin tahu yang tinggi sejak awal kelas.</p>
+                  </div>
+                  <div class="bg-red-50 p-6 rounded-2xl border border-red-100">
+                    <h3 class="text-sm font-bold text-red-700 uppercase tracking-widest mb-2"><i class="fa-solid fa-circle-minus mr-2"></i> Kekurangan</h3>
+                    <p class="text-gray-600 text-sm">Kegiatan apersepsi memakan waktu terlalu lama (20 menit), sehingga waktu praktik mandiri menjadi sedikit berkurang. Belum ada skenario cadangan jika terjadi kendala teknis di lab.</p>
+                  </div>
+                </div>
+                <div class="border-t border-gray-100 pt-8">
+                  <h3 class="text-sm font-bold text-blue-900 uppercase tracking-widest mb-3"><i class="fa-solid fa-book-open mr-2"></i> Kajian Teori</h3>
+                  <div class="bg-slate-50 p-6 rounded-2xl border border-slate-200 italic text-gray-700">
+                    "Konstruktivisme Piaget + ZPD Vygotsky (TaRL sebagai scaffolding). Memberikan dukungan yang tepat pada waktu yang tepat untuk membantu siswa mencapai potensi maksimal mereka."
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Analysis Card 2 (Placeholder) -->
+          <article class="bg-white rounded-3xl shadow-md border border-gray-100 overflow-hidden opacity-80 reveal">
+            <div class="p-8 border-b border-gray-50">
+              <span class="px-3 py-1 bg-gray-500 text-white text-xs font-bold rounded-full uppercase tracking-wider">Artefak 2</span>
+              <h2 class="text-2xl font-bold text-gray-400 mt-4">Analisis Media Pembelajaran</h2>
+            </div>
+            <div class="p-12 text-center italic text-gray-400">[Analisis untuk Media Pembelajaran akan diisi oleh Pak Egi]</div>
+          </article>
+
+          <!-- Analysis Card 3 (Placeholder) -->
+          <article class="bg-white rounded-3xl shadow-md border border-gray-100 overflow-hidden opacity-80 reveal">
+            <div class="p-8 border-b border-gray-50">
+              <span class="px-3 py-1 bg-gray-500 text-white text-xs font-bold rounded-full uppercase tracking-wider">Artefak 3</span>
+              <h2 class="text-2xl font-bold text-gray-400 mt-4">Analisis Hasil Kerja Siswa</h2>
+            </div>
+            <div class="p-12 text-center italic text-gray-400">[Analisis untuk Hasil Kerja Siswa akan diisi oleh Pak Egi]</div>
+          </article>
+        </div>
+      </div>
     </main>
 
     <!-- Footer -->
     <footer class="bg-slate-900 text-white py-12 mt-24">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <span class="text-xl font-bold tracking-tight">E-Portfolio <span class="text-blue-400">PPL</span></span>
-            <p class="text-slate-400 text-sm mt-4">&copy; 2026 Egi Pebriyawan. All rights reserved.</p>
-        </div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="text-xl font-bold tracking-tight">E-Portfolio <span class="text-blue-400">PPL</span></span>
+        <p class="text-slate-400 text-sm mt-4">&copy; 2026 Egi Pebriyawan. All rights reserved.</p>
+      </div>
     </footer>
 
     <!-- Main JS -->
     <script src="assets/js/main.js"></script>
-</body>
+  </body>
 </html>

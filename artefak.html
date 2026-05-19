@@ -1,206 +1,223 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Artefak - Egi Pebriyawan E-Portfolio PPL</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Custom Styles -->
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css" />
     <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body class="bg-slate-50">
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body class="bg-slate-50">
     <!-- Navbar -->
     <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm border-b border-gray-100">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-16 items-center">
-                <div class="flex-shrink-0 flex items-center">
-                    <a href="index.html" class="text-xl font-bold text-blue-900 tracking-tight">E-Portfolio <span class="text-blue-600">PPL</span></a>
-                </div>
-                <div class="hidden md:ml-6 md:flex md:space-x-8">
-                    <a href="index.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Profil</a>
-                    <a href="artefak.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-blue-600 border-b-2 border-blue-600">Artefak</a>
-                    <a href="analisis.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Analisis</a>
-                    <a href="model-guru.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Model Guru</a>
-                </div>
-                <div class="flex items-center md:hidden">
-                    <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
-                        <i class="fa-solid fa-bars text-xl"></i>
-                    </button>
-                </div>
-            </div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-16 items-center">
+          <div class="flex-shrink-0 flex items-center">
+            <a href="index.html" class="text-xl font-bold text-blue-900 tracking-tight">E-Portfolio <span class="text-blue-600">PPL</span></a>
+          </div>
+          <div class="hidden md:ml-6 md:flex md:space-x-8">
+            <a href="index.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Profil</a>
+            <a href="artefak.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-blue-600 border-b-2 border-blue-600">Artefak</a>
+            <a href="analisis.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Analisis</a>
+            <a href="model-guru.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Model Guru</a>
+          </div>
+          <div class="flex items-center md:hidden">
+            <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
+              <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+          </div>
         </div>
+      </div>
 
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100">
-            <div class="pt-2 pb-3 space-y-1">
-                <a href="index.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Profil</a>
-                <a href="artefak.html" class="block pl-3 pr-4 py-2 border-l-4 border-blue-600 text-base font-medium text-blue-700 bg-blue-50">Artefak</a>
-                <a href="analisis.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Analisis</a>
-                <a href="model-guru.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Model Guru</a>
-            </div>
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100">
+        <div class="pt-2 pb-3 space-y-1">
+          <a href="index.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Profil</a>
+          <a href="artefak.html" class="block pl-3 pr-4 py-2 border-l-4 border-blue-600 text-base font-medium text-blue-700 bg-blue-50">Artefak</a>
+          <a href="analisis.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Analisis</a>
+          <a href="model-guru.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Model Guru</a>
         </div>
+      </div>
     </nav>
 
     <main class="py-16">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-16 reveal">
-                <h1 class="section-title">Artefak Pembelajaran</h1>
-                <p class="text-gray-500 max-w-2xl mx-auto mt-4 text-lg">
-                    Koleksi dokumen, media, dan hasil kerja selama masa PPL Terbimbing di SMAN 1 Bandung.
-                </p>
-            </div>
-
-            <!-- Tab Navigation -->
-            <div class="bg-white p-2 rounded-2xl shadow-sm border border-gray-100 mb-12 reveal">
-                <nav class="flex flex-wrap gap-2 justify-center" aria-label="Tabs">
-                    <button onclick="switchTab('cat-rpp')" class="tab-btn px-6 py-3 text-sm font-semibold rounded-xl border-b-2 border-blue-600 text-blue-600 bg-blue-50/50 hover:bg-blue-50 transition-all">
-                        <i class="fa-solid fa-file-invoice mr-2"></i> RPP
-                    </button>
-                    <button onclick="switchTab('cat-media')" class="tab-btn px-6 py-3 text-sm font-semibold rounded-xl border-b-2 border-transparent text-gray-500 hover:text-blue-600 hover:bg-blue-50 transition-all">
-                        <i class="fa-solid fa-photo-film mr-2"></i> Media
-                    </button>
-                    <button onclick="switchTab('cat-hasil')" class="tab-btn px-6 py-3 text-sm font-semibold rounded-xl border-b-2 border-transparent text-gray-500 hover:text-blue-600 hover:bg-blue-50 transition-all">
-                        <i class="fa-solid fa-user-check mr-2"></i> Hasil Siswa
-                    </button>
-                    <button onclick="switchTab('cat-penilaian')" class="tab-btn px-6 py-3 text-sm font-semibold rounded-xl border-b-2 border-transparent text-gray-500 hover:text-blue-600 hover:bg-blue-50 transition-all">
-                        <i class="fa-solid fa-clipboard-check mr-2"></i> Penilaian
-                    </button>
-                </nav>
-            </div>
-
-            <!-- Tab Contents -->
-            <div id="tab-container">
-                <!-- CATEGORY: RPP -->
-                <div id="cat-rpp" class="tab-content space-y-8 animate-fade-in">
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                        <!-- Card 1 -->
-                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift">
-                            <h3 class="text-xl font-bold text-gray-900 mb-4">RPP Kelas XI: Pemrograman C++ Dasar</h3>
-                            <p class="text-gray-500 text-sm mb-6">Membahas konsep percabangan dan perulangan dasar menggunakan bahasa pemrograman C++.</p>
-                            <div class="bg-gray-100 h-64 rounded-xl mb-6 flex items-center justify-center border-2 border-dashed border-gray-300">
-                                <p class="text-gray-400 text-center px-4">[File akan diunggah oleh Pak Egi - Preview PDF]</p>
-                            </div>
-                            <button class="w-full py-3 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-colors">
-                                <i class="fa-solid fa-download mr-2"></i> Unduh File
-                            </button>
-                        </div>
-                        <!-- Card 2 -->
-                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift">
-                            <h3 class="text-xl font-bold text-gray-900 mb-4">RPP Kelas X: Microsoft Excel Intermediate</h3>
-                            <p class="text-gray-500 text-sm mb-6">Fokus pada penggunaan fungsi VLOOKUP, HLOOKUP dan analisis data sederhana.</p>
-                            <div class="bg-gray-100 h-64 rounded-xl mb-6 flex items-center justify-center border-2 border-dashed border-gray-300">
-                                <p class="text-gray-400 text-center px-4">[File akan diunggah oleh Pak Egi - Preview PDF]</p>
-                            </div>
-                            <button class="w-full py-3 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-colors">
-                                <i class="fa-solid fa-download mr-2"></i> Unduh File
-                            </button>
-                        </div>
-                        <!-- Card 3 -->
-                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift">
-                            <h3 class="text-xl font-bold text-gray-900 mb-4">RPP Diferensiasi</h3>
-                            <p class="text-gray-500 text-sm mb-6">Rencana pembelajaran yang disesuaikan dengan beragam tingkat kesiapan siswa.</p>
-                            <div class="bg-gray-100 h-64 rounded-xl mb-6 flex items-center justify-center border-2 border-dashed border-gray-300">
-                                <p class="text-gray-400 text-center px-4">[File akan diunggah oleh Pak Egi - Preview PDF]</p>
-                            </div>
-                            <button class="w-full py-3 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-colors">
-                                <i class="fa-solid fa-download mr-2"></i> Unduh File
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CATEGORY: Media -->
-                <div id="cat-media" class="tab-content hidden space-y-8 animate-fade-in">
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift">
-                            <h3 class="text-xl font-bold text-gray-900 mb-4 text-center">Video Tutorial: Live Coding</h3>
-                            <div class="aspect-video bg-gray-900 rounded-xl mb-6 flex items-center justify-center overflow-hidden">
-                                <p class="text-gray-500 text-center px-4">[Video YouTube akan di-embed di sini]</p>
-                            </div>
-                            <p class="text-gray-500 text-sm text-center">Demonstrasi praktik langsung pemrograman untuk membantu pemahaman mandiri siswa.</p>
-                        </div>
-                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift">
-                            <h3 class="text-xl font-bold text-gray-900 mb-4 text-center">Slide PPT: Cara Kerja Komputer</h3>
-                            <div class="aspect-video bg-gray-100 rounded-xl mb-6 flex items-center justify-center border-2 border-dashed border-gray-300">
-                                <p class="text-gray-400 text-center px-4">[Preview Google Slides akan di-embed di sini]</p>
-                            </div>
-                            <p class="text-gray-500 text-sm text-center">Media visual interaktif menjelaskan konsep sistem biner dan arsitektur hardware.</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CATEGORY: Hasil Siswa -->
-                <div id="cat-hasil" class="tab-content hidden space-y-8 animate-fade-in">
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift">
-                            <h3 class="font-bold mb-2">Asesmen Diagnostik Kelas X</h3>
-                            <div class="aspect-square bg-gray-50 rounded-xl mb-4 border border-gray-200 flex items-center justify-center">
-                                <i class="fa-solid fa-file-excel text-green-600 text-4xl"></i>
-                            </div>
-                            <p class="text-xs text-gray-400">[Screenshot Hasil Kerja]</p>
-                        </div>
-                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift">
-                            <h3 class="font-bold mb-2">Kode C++ Siswa</h3>
-                            <div class="aspect-square bg-gray-50 rounded-xl mb-4 border border-gray-200 flex items-center justify-center text-blue-600 text-4xl">
-                                <i class="fa-solid fa-code"></i>
-                            </div>
-                            <p class="text-xs text-gray-400">[Screenshot Hasil Kerja]</p>
-                        </div>
-                        <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift">
-                            <h3 class="font-bold mb-2">Google Sheets Siswa</h3>
-                            <div class="aspect-square bg-gray-50 rounded-xl mb-4 border border-gray-200 flex items-center justify-center text-green-500 text-4xl">
-                                <i class="fa-solid fa-file-spreadsheet"></i>
-                            </div>
-                            <p class="text-xs text-gray-400">[Screenshot Hasil Kerja]</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- CATEGORY: Penilaian -->
-                <div id="cat-penilaian" class="tab-content hidden space-y-8 animate-fade-in">
-                    <div class="max-w-4xl mx-auto space-y-6">
-                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between hover:border-blue-200 transition-colors">
-                            <div class="flex items-center">
-                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mr-4">
-                                    <i class="fa-solid fa-list-check"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-gray-900">Lampiran 7: Instrumen Penilaian RPP</h4>
-                                    <p class="text-sm text-gray-500">Penilaian dari Guru Pamong & DPL.</p>
-                                </div>
-                            </div>
-                            <button class="px-4 py-2 text-blue-600 font-semibold border border-blue-600 rounded-lg hover:bg-blue-600 hover:text-white transition-all">Lihat</button>
-                        </div>
-                        <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between hover:border-blue-200 transition-colors">
-                            <div class="flex items-center">
-                                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mr-4">
-                                    <i class="fa-solid fa-chalkboard-user"></i>
-                                </div>
-                                <div>
-                                    <h4 class="font-bold text-gray-900">Lampiran 8: Instrumen Praktik Mengajar</h4>
-                                    <p class="text-sm text-gray-500">Feedback langsung observasi kelas.</p>
-                                </div>
-                            </div>
-                            <button class="px-4 py-2 text-blue-600 font-semibold border border-blue-600 rounded-lg hover:bg-blue-600 hover:text-white transition-all">Lihat</button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 reveal">
+          <h1 class="section-title">Artefak Pembelajaran</h1>
+          <p class="text-gray-500 max-w-2xl mx-auto mt-4 text-lg">Koleksi dokumen, media, dan hasil kerja selama masa PPL Terbimbing di SMAN 1 Bandung.</p>
         </div>
+
+        <!-- Tab Navigation -->
+        <div class="bg-white p-2 rounded-2xl shadow-sm border border-gray-100 mb-12 reveal">
+          <nav class="flex flex-wrap gap-2 justify-center" aria-label="Tabs">
+            <button onclick="switchTab('cat-rpp')" class="tab-btn px-6 py-3 text-sm font-semibold rounded-xl border-b-2 border-blue-600 text-blue-600 bg-blue-50/50 hover:bg-blue-50 transition-all">
+              <i class="fa-solid fa-file-invoice mr-2"></i> RPP
+            </button>
+            <button onclick="switchTab('cat-media')" class="tab-btn px-6 py-3 text-sm font-semibold rounded-xl border-b-2 border-transparent text-gray-500 hover:text-blue-600 hover:bg-blue-50 transition-all">
+              <i class="fa-solid fa-photo-film mr-2"></i> Media
+            </button>
+            <button onclick="switchTab('cat-hasil')" class="tab-btn px-6 py-3 text-sm font-semibold rounded-xl border-b-2 border-transparent text-gray-500 hover:text-blue-600 hover:bg-blue-50 transition-all">
+              <i class="fa-solid fa-user-check mr-2"></i> Hasil Siswa
+            </button>
+            <button onclick="switchTab('cat-penilaian')" class="tab-btn px-6 py-3 text-sm font-semibold rounded-xl border-b-2 border-transparent text-gray-500 hover:text-blue-600 hover:bg-blue-50 transition-all">
+              <i class="fa-solid fa-clipboard-check mr-2"></i> Penilaian
+            </button>
+          </nav>
+        </div>
+
+        <!-- Tab Contents -->
+        <div id="tab-container">
+          <!-- CATEGORY: RPP -->
+          <div id="cat-rpp" class="tab-content space-y-8 animate-fade-in">
+            <div class="grid gap-8 [grid-template-columns:repeat(auto-fit,minmax(320px,1fr))]">
+              <!-- Card 1 -->
+              <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift flex flex-col">
+                <h3 class="text-xl font-bold text-gray-900 mb-3 line-clamp-2 min-h-[3.5rem]">RPP Kelas XI: Pemrograman C Dasar</h3>
+                <p class="text-gray-500 text-sm mb-6 line-clamp-3 min-h-[3.75rem]">Membahas konsep percabangan dan perulangan dasar menggunakan bahasa pemrograman C.</p>
+                <div class="bg-gray-100 h-48 rounded-xl mb-6 flex items-center justify-center border-2 border-dashed border-gray-300 flex-shrink-0">
+                  <iframe src="https://drive.google.com/file/d/FILE_ID/preview" class="w-full h-48 rounded-xl mb-6 flex-shrink-0 border border-gray-200" loading="lazy"></iframe>
+                </div>
+                <button class="mt-auto w-full py-3 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-colors"><i class="fa-solid fa-download mr-2"></i> Unduh File</button>
+              </div>
+
+              <!-- Card 2 -->
+              <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift flex flex-col">
+                <h3 class="text-xl font-bold text-gray-900 mb-3 line-clamp-2 min-h-[3.5rem]">RPP Kelas X: Microsoft Excel Intermediate</h3>
+                <p class="text-gray-500 text-sm mb-6 line-clamp-3 min-h-[3.75rem]">Fokus pada penggunaan fungsi VLOOKUP, HLOOKUP dan analisis data sederhana.</p>
+                <div class="bg-gray-100 h-48 rounded-xl mb-6 flex items-center justify-center border-2 border-dashed border-gray-300 flex-shrink-0">
+                  <iframe src="https://drive.google.com/file/d/FILE_ID/preview" class="w-full h-48 rounded-xl mb-6 flex-shrink-0 border border-gray-200" loading="lazy"></iframe>
+                </div>
+                <button class="mt-auto w-full py-3 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-colors"><i class="fa-solid fa-download mr-2"></i> Unduh File</button>
+              </div>
+
+              <!-- Card 3 -->
+            </div>
+          </div>
+
+          <!-- CATEGORY: Media -->
+          <div id="cat-media" class="tab-content hidden space-y-8 animate-fade-in">
+            <div class="grid gap-8 [grid-template-columns:repeat(auto-fit,minmax(320px,1fr))]">
+              <!-- Media 1 -->
+              <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift flex flex-col">
+                <h3 class="text-xl font-bold text-gray-900 mb-4 text-center min-h-[3.5rem] line-clamp-2">Video Tutorial: Live Coding</h3>
+                <div class="aspect-video bg-gray-900 rounded-xl mb-6 flex-shrink-0 flex items-center justify-center overflow-hidden">
+                  <iframe class="w-full h-full" src="https://www.youtube.com/embed/VIDEO_ID" title="YouTube video player" frameborder="0" allowfullscreen></iframe>
+                </div>
+                <p class="text-gray-500 text-sm text-center min-h-[3rem] line-clamp-3">Demonstrasi praktik langsung pemrograman untuk membantu pemahaman mandiri siswa.</p>
+              </div>
+
+              <!-- Media 2 -->
+              <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift flex flex-col">
+                <h3 class="text-xl font-bold text-gray-900 mb-4 text-center min-h-[3.5rem] line-clamp-2">Slide Presentasi : Rumus IF</h3>
+                <div class="aspect-video rounded-xl overflow-hidden border border-gray-200 mb-6 bg-gray-50 flex-shrink-0">
+                  <img src="./assets/img/artefak/excel-if.svg" alt="Preview Slide Rumus IF" class="w-full h-full object-cover transition duration-300 hover:scale-105" />
+                </div>
+                <p class="text-gray-500 text-sm text-center min-h-[3rem] line-clamp-3 mb-5">Media visual interaktif untuk mengenalkan dasar bahasa pemrograman C kepada siswa.</p>
+                <a href="https://canva.link/excelif" target="_blank" class="mt-auto flex items-center justify-center w-full py-3 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-colors">
+                  <i class="fa-solid fa-up-right-from-square mr-2"></i>
+                  Lihat Presentasi
+                </a>
+              </div>
+
+              <!-- Media 3 -->
+              <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover-lift flex flex-col">
+                <h3 class="text-xl font-bold text-gray-900 mb-4 text-center min-h-[3.5rem] line-clamp-2">Slide Presentasi : Mengenal Dunia C</h3>
+                <div class="aspect-video rounded-xl overflow-hidden border border-gray-200 mb-6 bg-gray-50 flex-shrink-0">
+                  <img src="./assets/img/artefak/presentasi-mengenal-dunia-c.svg" alt="Preview Slide Mengenal Dunia C" class="w-full h-full object-cover transition duration-300 hover:scale-105" />
+                </div>
+                <p class="text-gray-500 text-sm text-center min-h-[3rem] line-clamp-3 mb-5">Media visual interaktif untuk mengenalkan dasar bahasa pemrograman C kepada siswa.</p>
+                <a href="https://canva.link/nn7vffs4s3gw71w" target="_blank" class="mt-auto flex items-center justify-center w-full py-3 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-colors">
+                  <i class="fa-solid fa-up-right-from-square mr-2"></i>
+                  Lihat Presentasi
+                </a>
+              </div>
+              <!-- Akhir Div-->
+            </div>
+          </div>
+
+          <!-- CATEGORY: Hasil Siswa -->
+          <div id="cat-hasil" class="tab-content hidden space-y-8">
+            <div class="grid gap-8 [grid-template-columns:repeat(auto-fit,minmax(320px,1fr))]">
+              <!-- Card -->
+              <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100 hover-lift">
+                <h3 class="text-lg font-bold text-gray-900 mb-4">Asesmen Diagnostik Kelas X</h3>
+
+                <div class="aspect-square rounded-2xl overflow-hidden border border-gray-200 mb-4 bg-gray-50">
+                  <img src="./assets/images/asesmen-diagnostik.webp" alt="Asesmen Diagnostik" class="w-full h-full object-cover transition duration-300 hover:scale-105" />
+                </div>
+
+                <p class="text-sm text-gray-500 leading-relaxed">Dokumentasi hasil asesmen diagnostik siswa menggunakan Microsoft Excel.</p>
+              </div>
+
+              <!-- Card -->
+              <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100 hover-lift">
+                <h3 class="text-lg font-bold text-gray-900 mb-4">Praktik Pemrograman C</h3>
+
+                <div class="aspect-square rounded-2xl overflow-hidden border border-gray-200 mb-4 bg-gray-50">
+                  <img src="./assets/images/cpp-siswa.webp" alt="Praktik Pemrograman C" class="w-full h-full object-cover transition duration-300 hover:scale-105" />
+                </div>
+
+                <p class="text-sm text-gray-500 leading-relaxed">Hasil latihan coding siswa dalam memahami konsep dasar C.</p>
+              </div>
+
+              <!-- Card -->
+              <div class="bg-white rounded-2xl p-5 shadow-sm border border-gray-100 hover-lift">
+                <h3 class="text-lg font-bold text-gray-900 mb-4">Pengolahan Data Microsoft Excel</h3>
+
+                <div class="aspect-square rounded-2xl overflow-hidden border border-gray-200 mb-4 bg-gray-50">
+                  <img src="./assets/images/google-sheets.webp" alt="Google Sheets" class="w-full h-full object-cover transition duration-300 hover:scale-105" />
+                </div>
+
+                <p class="text-sm text-gray-500 leading-relaxed">Aktivitas pengolahan dan visualisasi data sederhana oleh siswa.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- CATEGORY: Penilaian -->
+          <div id="cat-penilaian" class="tab-content hidden space-y-8 animate-fade-in">
+            <div class="grid gap-8 [grid-template-columns:repeat(auto-fit,minmax(320px,1fr))]">
+              <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between hover:border-blue-200 transition-colors">
+                <div class="flex items-center">
+                  <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mr-4">
+                    <i class="fa-solid fa-list-check"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-gray-900">Lampiran 7: Instrumen Penilaian RPP</h4>
+                    <p class="text-sm text-gray-500">Penilaian dari Guru Pamong & DPL.</p>
+                  </div>
+                </div>
+                <button class="px-4 py-2 text-blue-600 font-semibold border border-blue-600 rounded-lg hover:bg-blue-600 hover:text-white transition-all">Lihat</button>
+              </div>
+              <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex items-center justify-between hover:border-blue-200 transition-colors">
+                <div class="flex items-center">
+                  <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center text-blue-600 mr-4">
+                    <i class="fa-solid fa-chalkboard-user"></i>
+                  </div>
+                  <div>
+                    <h4 class="font-bold text-gray-900">Lampiran 8: Instrumen Praktik Mengajar</h4>
+                    <p class="text-sm text-gray-500">Feedback langsung observasi kelas.</p>
+                  </div>
+                </div>
+                <button class="px-4 py-2 text-blue-600 font-semibold border border-blue-600 rounded-lg hover:bg-blue-600 hover:text-white transition-all">Lihat</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </main>
 
     <!-- Footer -->
     <footer class="bg-slate-900 text-white py-12 mt-24">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <span class="text-xl font-bold tracking-tight">E-Portfolio <span class="text-blue-400">PPL</span></span>
-            <p class="text-slate-400 text-sm mt-4">&copy; 2026 Egi Pebriyawan. All rights reserved.</p>
-        </div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <span class="text-xl font-bold tracking-tight">E-Portfolio <span class="text-blue-400">PPL</span></span>
+        <p class="text-slate-400 text-sm mt-4">&copy; 2026 Egi Pebriyawan. All rights reserved.</p>
+      </div>
     </footer>
 
     <!-- Main JS -->
     <script src="assets/js/main.js"></script>
-</body>
+  </body>
 </html>

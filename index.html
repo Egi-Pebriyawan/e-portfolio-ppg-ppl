@@ -1,177 +1,178 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Profil - Egi Pebriyawan E-Portfolio PPL</title>
-    <meta name="description" content="E-Portfolio PPL Terbimbing Egi Pebriyawan, mahasiswa Informatika SMAN 1 Bandung.">
+    <meta name="description" content="E-Portfolio PPL Terbimbing Egi Pebriyawan, mahasiswa Informatika SMAN 1 Bandung." />
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Custom Styles -->
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css" />
     <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
-<body class="bg-slate-50">
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  </head>
+  <body class="bg-slate-50">
     <!-- SECTION: Navbar -->
     <nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md shadow-sm border-b border-gray-100">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-16 items-center">
-                <div class="flex-shrink-0 flex items-center">
-                    <span class="text-xl font-bold text-blue-900 tracking-tight">E-Portfolio <span class="text-blue-600">PPL</span></span>
-                </div>
-                <!-- Desktop Menu -->
-                <div class="hidden md:ml-6 md:flex md:space-x-8">
-                    <a href="index.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-blue-600 border-b-2 border-blue-600">Profil</a>
-                    <a href="artefak.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Artefak</a>
-                    <a href="analisis.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Analisis</a>
-                    <a href="model-guru.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Model Guru</a>
-                </div>
-                <!-- Mobile menu button -->
-                <div class="flex items-center md:hidden">
-                    <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
-                        <i class="fa-solid fa-bars text-xl"></i>
-                    </button>
-                </div>
-            </div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between h-16 items-center">
+          <div class="flex-shrink-0 flex items-center">
+            <span class="text-xl font-bold text-blue-900 tracking-tight">E-Portfolio <span class="text-blue-600">PPL</span></span>
+          </div>
+          <!-- Desktop Menu -->
+          <div class="hidden md:ml-6 md:flex md:space-x-8">
+            <a href="index.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-blue-600 border-b-2 border-blue-600">Profil</a>
+            <a href="artefak.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Artefak</a>
+            <a href="analisis.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Analisis</a>
+            <a href="model-guru.html" class="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-blue-600 hover:border-blue-300 transition-colors">Model Guru</a>
+          </div>
+          <!-- Mobile menu button -->
+          <div class="flex items-center md:hidden">
+            <button id="mobile-menu-btn" type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
+              <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+          </div>
         </div>
+      </div>
 
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 animate-fade-in">
-            <div class="pt-2 pb-3 space-y-1">
-                <a href="index.html" class="block pl-3 pr-4 py-2 border-l-4 border-blue-600 text-base font-medium text-blue-700 bg-blue-50">Profil</a>
-                <a href="artefak.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Artefak</a>
-                <a href="analisis.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Analisis</a>
-                <a href="model-guru.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Model Guru</a>
-            </div>
+      <!-- Mobile Menu -->
+      <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-gray-100 animate-fade-in">
+        <div class="pt-2 pb-3 space-y-1">
+          <a href="index.html" class="block pl-3 pr-4 py-2 border-l-4 border-blue-600 text-base font-medium text-blue-700 bg-blue-50">Profil</a>
+          <a href="artefak.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Artefak</a>
+          <a href="analisis.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Analisis</a>
+          <a href="model-guru.html" class="block pl-3 pr-4 py-2 border-l-4 border-transparent text-base font-medium text-gray-600 hover:bg-gray-50 hover:border-gray-300 hover:text-gray-800">Model Guru</a>
         </div>
+      </div>
     </nav>
 
     <main>
-        <!-- SECTION: Hero Section -->
-        <section class="relative bg-white pt-16 pb-24 overflow-hidden">
-            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="lg:grid lg:grid-cols-12 lg:gap-8">
-                    <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left reveal">
-                        <h1 class="text-4xl tracking-tight font-extrabold text-gray-900 sm:text-5xl md:text-6xl">
-                            <span class="block text-gray-900">Halo, Saya</span>
-                            <span class="block text-blue-600">Egi Pebriyawan</span>
-                        </h1>
-                        <p class="mt-3 text-base text-gray-500 sm:mt-5 sm:text-xl lg:text-lg xl:text-xl">
-                            Mahasiswa PPL Informatika SMAN 1 Bandung. Berkomitmen untuk menginspirasi siswa melalui teknologi dan pendidikan yang bermakna.
-                        </p>
-                        <div class="mt-8 flex flex-col sm:flex-row sm:justify-center lg:justify-start gap-4">
-                            <div class="rounded-md shadow">
-                                <a href="artefak.html" class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-blue-600 hover:bg-blue-700 md:py-4 md:text-lg md:px-10 transition-all transform hover:scale-105">
-                                    Lihat Artefak
-                                </a>
-                            </div>
-                            <div class="rounded-md">
-                                <a href="#profil" class="w-full flex items-center justify-center px-8 py-3 border border-gray-300 text-base font-medium rounded-lg text-gray-700 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10 transition-all">
-                                    Tentang Saya
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center reveal">
-                        <div class="relative mx-auto w-full rounded-full shadow-2xl lg:max-w-md overflow-hidden aspect-square border-8 border-white">
-                            <img class="w-full h-full object-cover" src="assets/img/foto-profil.png" alt="Foto Profil Egi Pebriyawan">
-                        </div>
-                        <!-- Decorative elements -->
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-blue-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-teal-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse delay-700"></div>
-                    </div>
+      <!-- SECTION: Hero Section -->
+      <section class="relative bg-white pt-16 pb-24 overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="lg:grid lg:grid-cols-12 lg:gap-8">
+            <div class="sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left reveal">
+              <h1 class="text-4xl tracking-tight font-extrabold text-gray-900 sm:text-5xl md:text-6xl">
+                <span class="block text-gray-900">Halo, Saya</span>
+                <span class="block text-blue-600">Egi Pebriyawan</span>
+              </h1>
+              <p class="mt-3 text-base text-gray-500 sm:mt-5 sm:text-xl lg:text-lg xl:text-xl">
+                Mahasiswa PPG Prajabatan PPL Informatika SMAN 1 Bandung. Berkomitmen untuk menginspirasi siswa melalui teknologi dan pendidikan yang bermakna.
+              </p>
+              <div class="mt-8 flex flex-col sm:flex-row sm:justify-center lg:justify-start gap-4">
+                <div class="rounded-md shadow">
+                  <a
+                    href="artefak.html"
+                    class="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-blue-600 hover:bg-blue-700 md:py-4 md:text-lg md:px-10 transition-all transform hover:scale-105"
+                  >
+                    Lihat Artefak
+                  </a>
                 </div>
+                <div class="rounded-md">
+                  <a href="#profil" class="w-full flex items-center justify-center px-8 py-3 border border-gray-300 text-base font-medium rounded-lg text-gray-700 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10 transition-all">
+                    Tentang Saya
+                  </a>
+                </div>
+              </div>
             </div>
-        </section>
+            <div class="mt-12 relative sm:max-w-lg sm:mx-auto lg:mt-0 lg:max-w-none lg:mx-0 lg:col-span-6 lg:flex lg:items-center reveal">
+              <div class="relative mx-auto w-full rounded-full shadow-2xl lg:max-w-md overflow-hidden aspect-square border-8 border-white">
+                <img class="w-full h-full object-cover" src="assets/img/foto-profil.jpeg" alt="Foto Profil Egi Pebriyawan" />
+              </div>
+              <!-- Decorative elements -->
+              <div class="absolute -top-10 -right-10 w-32 h-32 bg-blue-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse"></div>
+              <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-teal-100 rounded-full mix-blend-multiply filter blur-xl opacity-70 animate-pulse delay-700"></div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <!-- SECTION: Quote -->
-        <section class="bg-blue-600 py-16">
-            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
-                <i class="fa-solid fa-quote-left text-blue-300 text-4xl mb-6"></i>
-                <blockquote class="text-2xl font-medium text-white italic leading-relaxed">
-                    "The mediocre teacher tells. The good teacher explains. The superior teacher demonstrates. The great teacher inspires."
-                </blockquote>
-                <p class="mt-4 text-blue-100 font-semibold">— William Arthur Ward</p>
-            </div>
-        </section>
+      <!-- SECTION: Quote -->
+      <section class="bg-blue-600 py-16">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center reveal">
+          <i class="fa-solid fa-quote-left text-blue-300 text-4xl mb-6"></i>
+          <blockquote class="text-2xl font-medium text-white italic leading-relaxed">"The mediocre teacher tells. The good teacher explains. The superior teacher demonstrates. The great teacher inspires."</blockquote>
+          <p class="mt-4 text-blue-100 font-semibold">— William Arthur Ward</p>
+        </div>
+      </section>
 
-        <!-- SECTION: Profil Detil -->
-        <section id="profil" class="py-24 bg-white">
-            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div class="text-center mb-16 reveal">
-                    <h2 class="section-title">Profil Mahasiswa</h2>
-                </div>
-                
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-                    <div class="reveal">
-                        <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center">
-                            <i class="fa-solid fa-user-graduate text-blue-600 mr-3"></i> Motivasi & Perjalanan
-                        </h3>
-                        <div class="prose prose-blue text-gray-600 lg:prose-lg">
-                            <p class="mb-4">
-                                [Placeholder: Narasi lengkap profil akan diisi oleh Pak Egi. Bagian ini menceritakan perjalanan Anda dari awal hingga menjadi mahasiswa PPL di SMAN 1 Bandung.]
-                            </p>
-                            <p>
-                                [Placeholder: Motivasi Anda menjadi guru Informatika dan apa yang ingin Anda capai selama masa Praktik Pengalaman Lapangan ini.]
-                            </p>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 reveal">
-                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover-lift">
-                            <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white mb-4">
-                                <i class="fa-solid fa-id-card"></i>
-                            </div>
-                            <h4 class="font-bold text-gray-900">Identitas</h4>
-                            <p class="text-sm text-gray-500 mt-1">NIM: 2531035</p>
-                            <p class="text-sm text-gray-500">Prodi: Informatika</p>
-                        </div>
-                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover-lift">
-                            <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white mb-4">
-                                <i class="fa-solid fa-location-dot"></i>
-                            </div>
-                            <h4 class="font-bold text-gray-900">Asal Daerah</h4>
-                            <p class="text-sm text-gray-500 mt-1">[Placeholder: Nama Kota/Kabupaten]</p>
-                        </div>
-                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover-lift">
-                            <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white mb-4">
-                                <i class="fa-solid fa-university"></i>
-                            </div>
-                            <h4 class="font-bold text-gray-900">Kampus</h4>
-                            <p class="text-sm text-gray-500 mt-1">Universitas Pendidikan Indonesia (UPI)</p>
-                        </div>
-                        <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover-lift">
-                            <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white mb-4">
-                                <i class="fa-solid fa-school"></i>
-                            </div>
-                            <h4 class="font-bold text-gray-900">Tempat PPL</h4>
-                            <p class="text-sm text-gray-500 mt-1">SMAN 1 Bandung</p>
-                        </div>
-                    </div>
-                </div>
+      <!-- SECTION: Profil Detil -->
+      <section id="profil" class="py-24 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="text-center mb-16 reveal">
+            <h2 class="section-title">Profil Mahasiswa</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="reveal">
+              <h3 class="text-2xl font-bold text-gray-900 mb-6 flex items-center"><i class="fa-solid fa-user-graduate text-blue-600 mr-3"></i> Motivasi & Perjalanan</h3>
+              <div class="prose prose-blue text-justify text-gray-600 lg:prose-lg">
+                <p class="mb-4">
+                  Ketertarikan saya terhadap teknologi dan pendidikan membawa saya untuk terus belajar dan berkembang sebagai calon pendidik di bidang Informatika. Melalui Praktik Pengalaman Lapangan (PPL) di SMAN 1 Bandung, saya
+                  mendapatkan kesempatan untuk memahami dunia pendidikan secara langsung serta menciptakan pembelajaran yang aktif, kreatif, dan relevan dengan perkembangan teknologi saat ini.
+                </p>
+
+                <p>
+                  Bagi saya, Informatika bukan hanya tentang teknologi, tetapi juga tentang membangun pola pikir kritis, kreatif, dan bijak di era digital. Melalui pengalaman ini, saya berharap dapat terus berkembang menjadi pendidik yang
+                  mampu memberikan pembelajaran yang bermakna dan menginspirasi siswa untuk terus bertumbuh.
+                </p>
+              </div>
             </div>
-        </section>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 reveal">
+              <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover-lift">
+                <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white mb-4">
+                  <i class="fa-solid fa-id-card"></i>
+                </div>
+                <h4 class="font-bold text-gray-900">Identitas</h4>
+                <p class="text-sm text-gray-500 mt-1">NIM: 2531035</p>
+                <p class="text-sm text-gray-500">Prodi: Informatika</p>
+              </div>
+              <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover-lift">
+                <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white mb-4">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <h4 class="font-bold text-gray-900">Asal Daerah</h4>
+                <p class="text-sm text-gray-500 mt-1">Ciamis</p>
+              </div>
+              <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover-lift">
+                <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white mb-4">
+                  <i class="fa-solid fa-university"></i>
+                </div>
+                <h4 class="font-bold text-gray-900">Kampus</h4>
+                <p class="text-sm text-gray-500 mt-1">Universitas Pendidikan Indonesia (UPI)</p>
+              </div>
+              <div class="bg-slate-50 p-6 rounded-2xl border border-slate-100 hover-lift">
+                <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white mb-4">
+                  <i class="fa-solid fa-school"></i>
+                </div>
+                <h4 class="font-bold text-gray-900">Tempat PPL</h4>
+                <p class="text-sm text-gray-500 mt-1">SMAN 1 Bandung</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
     </main>
 
     <!-- SECTION: Footer -->
     <footer class="bg-slate-900 text-white py-12">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row justify-between items-center">
-                <div class="mb-6 md:mb-0">
-                    <span class="text-xl font-bold tracking-tight">E-Portfolio <span class="text-blue-400">PPL</span></span>
-                    <p class="text-slate-400 text-sm mt-2">&copy; 2026 Egi Pebriyawan. All rights reserved.</p>
-                </div>
-                <div class="flex space-x-6">
-                    <a href="#" class="text-slate-400 hover:text-white transition-colors text-xl"><i class="fa-brands fa-github"></i></a>
-                    <a href="#" class="text-slate-400 hover:text-white transition-colors text-xl"><i class="fa-brands fa-linkedin"></i></a>
-                    <a href="#" class="text-slate-400 hover:text-white transition-colors text-xl"><i class="fa-brands fa-instagram"></i></a>
-                </div>
-            </div>
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="mb-6 md:mb-0">
+            <span class="text-xl font-bold tracking-tight">E-Portfolio <span class="text-blue-400">PPL</span></span>
+            <p class="text-slate-400 text-sm mt-2">&copy; 2026 Egi Pebriyawan. All rights reserved.</p>
+          </div>
+          <div class="flex space-x-6">
+            <a href="https://github.com/Egi-Pebriyawan" class="text-slate-400 hover:text-white transition-colors text-xl"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/egi-pebriyawan-38624a291/" class="text-slate-400 hover:text-white transition-colors text-xl"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.instagram.com/egipebriyawan/" class="text-slate-400 hover:text-white transition-colors text-xl"><i class="fa-brands fa-instagram"></i></a>
+          </div>
         </div>
+      </div>
     </footer>
 
     <!-- Main JS -->
     <script src="assets/js/main.js"></script>
-</body>
+  </body>
 </html>
